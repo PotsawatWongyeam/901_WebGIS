@@ -1,0 +1,133 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap');
+body {
+            font-family: 'Prompt', sans-serif;
+            margin: 0;
+ }
+.all-browsers {
+  margin: 0;
+  padding: 5px;
+  background-color: #2f231a;
+}
+.all-browsers > h1, .browser {
+  margin: 10px;
+  padding: 5px;
+}
+.browser {
+  background: white;
+}
+.browser > h2, p {
+  margin: 4px;
+  font-size: 90%;
+}
+* {
+  box-sizing: border-box;
+}
+
+div.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+div.gallery-item {
+  margin: 5px;
+  border: 1px solid #ccc;
+  width: calc(25% - 20px);
+}
+
+div.gallery-item:hover {
+  border: 1px solid #777;
+}
+
+div.gallery-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+div.gallery-item div.desc {
+  padding: 15px;
+  text-align: center;
+}
+
+@media only screen and (max-width: 768px) {
+  div.gallery-item {
+    width: calc(50% - 20px);
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  div.gallery-item {
+    width: calc(100% - 20px);
+  }
+}
+</style>
+</head>
+<body>
+<article class="all-browsers">
+  <h1 style="color: #ffffff;">About Me</h1>
+  <article class="browser">
+    <h2><a href="index.html">Home</a></h2>
+    <p>กลับไปหน้าแรก</p>
+  </article>
+  <article class="browser">
+    <h2><a href="aboutme.html">About Me</a></h2>
+    <p>กลับไปหน้าเกี่ยวกับฉัน</p>
+  </article>
+  <article class="browser">
+    <h2><a href="qgis2web.html">Web Mapping</a></h2>
+    <p>กลับไปหน้า Interactive Map</p>
+  </article>
+</article>
+    <div style="background-color: #EDE9E6; padding: 10px; margin-top: 20px;">
+        <h2 style="text-align: center; font-size: 24px; color: #3e322e;">Personal Information</h2>
+        <center><img src="Potsawat.jpeg" alt="Potsawat Wongyeam" style="width: 150px; height: auto; border-radius: 50%;"></center>
+        <p style="text-align: center; font-size: 18px; color: #C9996B;"></p>
+        <br><b>ชื่อ-นามสกุล : </b> นายพศวัต วงษ์แย้ม
+        <br><b>ชื่อเล่น : </b> ปอนด์
+        <br><b>การศึกษา : </b>ชั้นปีที่ 3 สาขาวิชาภูมิสารสนเทศ มหาวิทยาลัยศรีนครินทรวิโรฒ
+        <br><b>อายุ : </b>21 ปี
+        <br><b>สีที่ชอบ : </b> สีน้ำเงิน
+        <br><b>งานอดิเรก : </b> เล่นเกม ฟังเพลง
+        <br><b>แนวเพลงที่ชอบ : </b> Pop, Rock
+        <br><b>สัตว์ที่ชอบ : </b> แมว
+        <br><b>อาหารที่ชอบ : </b> ราเมน
+        <br><b>สถานที่ที่ชอบ : </b> ชายทะเล
+        <br><b>ความสนใจในรายวิชา : </b> การเขียนโค้ดเพื่อแสดงผลข้อมูล เทคโนโลยีภูมิสารสนเทศ การวิเคราะห์ข้อมูลเชิงพื้นที่
+        <br><b>เป้าหมายในอนาคต : </b> พัฒนาทักษะการเขียนโค้ดและการวิเคราะห์ข้อมูลเชิงพื้นที่เพื่อสร้างแผนที่และเครื่องมือวิเคราะห์ที่ดีมากยิ่งขึ้นในอนาคต
+    </div>
+<h1 style="text-align: center; font-size: 24px; color: #3e322e;">Photo Gallery</h1>
+<h4 style="text-align: center; font-size: 18px; color: #3e322e;">Field Tech 2026</h4>
+<div class="gallery">
+<div class="gallery-item">
+  <a target="_blank" href="IMG_4470.jpg">
+    <img src="IMG_4470.jpg" alt="Hatwanakorn National Park" width="600" height="400">
+  </a>
+  <div class="desc">Hatwanakorn National Park</div>
+</div>
+<div class="gallery-item">
+  <a target="_blank" href="IMG_4227.jpg"">
+    <img src="IMG_4227.jpg" alt="Wanakorn Beach" width="600" height="400">
+  </a>
+  <div class="desc">Wanakorn Beach</div>
+</div>
+<div class="gallery-item">
+  <a target="_blank" href="IMG_4472.jpg">
+    <img src="IMG_4472.jpg" alt="Khao Sam Roi Yot" width="600" height="400">
+  </a>
+  <div class="desc">Khao Sam Roi Yot</div>
+</div>
+<div class="gallery-item">
+  <a target="_blank" href="IMG_4476.jpg">
+    <img src="IMG_4476.jpg" alt="Phraya Nakhon Cave" width="600" height="400">
+  </a>
+  <div class="desc">Phraya Nakhon Cave</div>
+</div>
+</body>
+</html>
